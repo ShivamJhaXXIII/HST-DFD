@@ -1,0 +1,60 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Datasets & preprocessed media/arrays (too large for GitHub)
+data/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.npy
+*.npz
+
+# Model checkpoints, training outputs & temporary saves
+checkpoints/
+checkpoints_*/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.tmp
+training_history.csv
+logs/
+*.log
+
+# Environment secrets
+.env
+.env.*
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
